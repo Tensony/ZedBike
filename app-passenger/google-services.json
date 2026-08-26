@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "13135975056",
+    "project_id": "com-example-zedbike-9cad8",
+    "storage_bucket": "com-example-zedbike-9cad8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:13135975056:android:8b1c7288175f67990e3e15",
+        "android_client_info": {
+          "package_name": "com.example.zedbike"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbb914Rw5EiCopjkd5emVfD0hL6irUhaM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
